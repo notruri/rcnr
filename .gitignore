@@ -48,3 +48,7 @@ samp.ban
 #
 
 *.sublime-workspace
+
+/bans.json
+/config.json
+/log.txt
