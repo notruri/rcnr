@@ -6,6 +6,7 @@ entry: main.pwn
 output: gamemodes/main.amx
 dependencies:
     - openmultiplayer/omp-stdlib
+    - AmyrAhmady/samp-plugin-crashdetect
 local: true
 runtime:
     version: openmp
