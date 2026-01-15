@@ -1,0 +1,11 @@
+site: ""
+user: notruri
+repo: rcnr
+tag: 0.0.1
+entry: main.pwn
+output: gamemodes/main.amx
+dependencies:
+    - openmultiplayer/omp-stdlib
+local: true
+runtime:
+    version: openmp
