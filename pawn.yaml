@@ -1,12 +1,55 @@
 site: ""
 user: notruri
 repo: rcnr
-tag: 0.0.1
 entry: main.pwn
 output: gamemodes/main.amx
 dependencies:
     - openmultiplayer/omp-stdlib
+    - pawn-lang/samp-stdlib@open.mp
+    - pawn-lang/pawn-stdlib@open.mp
+    - maddinat0r/sscanf
+    - notruri/YSI-Includes
     - AmyrAhmady/samp-plugin-crashdetect
+    - Zeex/amx_assembly
+    - Y-Less/code-parse.inc
+    - Y-Less/indirection
+    - PatrickGTR/MySQL-Prepared-Statements
+    - kristoisberg/samp-map-zones
+    - pBlueG/SA-MP-MySQL
+    - Sreyas-Sreelal/samp-bcrypt
+    - Southclaws/samp-ini
+    - Southclaws/samp-logger
+    - samp-incognito/samp-streamer-plugin:v2.9.6
 local: true
 runtime:
     version: openmp
+builds:
+    - name: dev
+      args:
+          - -;+
+          - -(+
+          - -d3
+          - -E
+          - -Z
+      includes:
+          - include/core
+          - include/core/account
+          - include/core/admin
+          - include/core/anti-cheat
+          - include/core/chat
+          - include/core/cmds
+          - include/core/gangs
+          - include/core/houses
+          - include/core/houses/furniture
+          - include/core/mapping
+          - include/core/player
+          - include/core/player/attachment
+          - include/core/player/job
+          - include/core/player/vehicle
+          - include/core/server
+          - include/core/server/dealership
+          - include/core/systems
+          - include/core/systems/jobs
+          - include/core/user-interface
+          - include/legacy
+          - include/utils
